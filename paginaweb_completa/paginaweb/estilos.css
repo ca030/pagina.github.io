@@ -1,0 +1,14 @@
+/* ==== ESTILO GENERAL ==== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f0f4f8; color: #333; line-height: 1.6; }
+header { background: linear-gradient(90deg, #004aad, #0077ff); color: white; text-align: center; padding: 30px 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.2); }
+header h1 { font-size: 2rem; letter-spacing: 1px; }
+nav { background: #003366; display: flex; flex-wrap: wrap; justify-content: center; padding: 10px 0; }
+nav a { color: white; text-decoration: none; padding: 10px 20px; margin: 5px; background: #0059b3; border-radius: 8px; transition: all 0.3s ease; }
+nav a:hover { background: #66a3ff; color: #000; }
+main, section { max-width: 900px; background: white; margin: 40px auto; padding: 30px; border-radius: 15px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+h1, h2 { color: #004aad; margin-bottom: 15px; }
+ul, ol { margin-left: 25px; margin-top: 10px; }
+a.boton { display: inline-block; margin-top: 20px; text-decoration: none; background: #004aad; color: white; padding: 10px 20px; border-radius: 8px; transition: 0.3s; }
+a.boton:hover { background: #0077ff; }
+footer { text-align: center; padding: 20px; background: #004aad; color: white; margin-top: 50px; }
